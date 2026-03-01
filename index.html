@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyansh AI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #0b3d2e;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #1db954;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#chat {
+    margin-top: 20px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.msg {
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 10px;
+}
+
+.user {
+    background: #1db954;
+    text-align: right;
+}
+
+.bot {
+    background: #145a32;
+}
+</style>
+</head>
+
+<body>
+
+<header>🌿 Priyansh AI Web Test</header>
+
+<div class="container">
+    <button onclick="addUser()">Send User Message</button>
+    <button onclick="addBot()">Send Bot Message</button>
+
+    <div id="chat"></div>
+</div>
+
+<script>
+function addUser(){
+    const div=document.createElement("div");
+    div.className="msg user";
+    div.innerText="Hello from User!";
+    document.getElementById("chat").appendChild(div);
+}
+
+function addBot(){
+    const div=document.createElement("div");
+    div.className="msg bot";
+    div.innerText="Hello from AI!";
+    document.getElementById("chat").appendChild(div);
+}
+</script>
+
+</body>
+</html>
